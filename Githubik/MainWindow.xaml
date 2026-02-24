@@ -7,6 +7,12 @@
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
     <Grid>
+        <StackPanel>
+            <TextBox x:Name="tbOne"/>
+            <TextBox x:Name="tbTwo"/>
+            <TextBlock x:Name="tblSumm"/>
+            <Button Content="Суммыыыыа" x:Name="btSumm" Click="btSumm_Click"/>
+        </StackPanel>
 
     </Grid>
 </Window>
