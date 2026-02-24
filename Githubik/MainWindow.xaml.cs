@@ -23,7 +23,7 @@ namespace Githubik
 
         private void btSumm_Click(object sender, RoutedEventArgs e)
         {
-            tblSumm.Text =  (int.Parse(tbOne.Text) + int.Parse(tbTwo.Text)).ToString();
+            tblSumm.Text =  (int.Parse(tbOne.Text) + int.Parse(tbTwo.Text)).ToString();//idk
         }
     }
 }
