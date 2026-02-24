@@ -25,5 +25,10 @@ namespace Githubik
         {
             tblSumm.Text =  (int.Parse(tbOne.Text) + int.Parse(tbTwo.Text)).ToString();
         }
+
+        private void BtMultiply_Click(object sender, RoutedEventArgs e)
+        {
+            tblSumm.Text = (int.Parse(tbOne.Text) * int.Parse(tbTwo.Text)).ToString();
+        }
     }
 }

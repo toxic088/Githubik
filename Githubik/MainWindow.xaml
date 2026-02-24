@@ -12,6 +12,8 @@
             <TextBox x:Name="tbTwo"/>
             <TextBlock x:Name="tblSumm"/>
             <Button Content="Суммыыыыа" x:Name="btSumm" Click="btSumm_Click"/>
+            <Button x:Name="BtMultiply" Click="BtMultiply_Click" Content="*"/>
+            <TextBlock x:Name="tblMult"/>
         </StackPanel>
 
     </Grid>
